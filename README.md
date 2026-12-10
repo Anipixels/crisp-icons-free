@@ -119,11 +119,17 @@ categories, so an icon is found by its name alone. 84 PNGs and 84 SVGs; files (1
 
 ## Full pack
 
-**[Crisp Icons on itch.io](https://anipixels.itch.io/crisp-icons)** has **590 icons** - these 42 and 548 more - in 13 categories, in white, dark and as
-coloured badges in 8 colours, as PNG at 32, 64, 128 and 256 px plus SVG, with sprite-sheet atlases, a searchable icon browser and a
-Godot 4 project with the same `CrispIcons` helper.
+**[Crisp Icons on itch.io](https://anipixels.itch.io/crisp-icons)** ($4.99) has **590 icons** — these 42 and 548 more — across 13 categories in white, dark and coloured badges (8 colours) as PNG at 32, 64, 128 and 256 px plus SVG, sprite-sheet atlases, an offline searchable `CATALOG.html` browser, and a Godot 4 project with `CrispIcons`.
 
-Or get every Crisp pack in one bundle: [Crisp Everything Bundle](https://itch.io/s/203391/crisp-everything-bundle).
+Or save with bundles: get 8 UI, icon and font packs in the [Crisp Complete UI & Icons Bundle](https://itch.io/s/229393/crisp-complete-ui-icons-bundle) ($11.99, normally $49.92) or all 24 Crisp packs in the [Crisp Everything Bundle](https://itch.io/s/203391/crisp-everything-bundle) ($17.99, normally $145.76).
+
+## Free browser tools & Godot 4 guides
+
+- [UI sound board](https://anipixels.github.io/tools/ui-sound-board/) — search and play 206 free SFX samplers in browser
+- [SFX pitch & variation studio](https://anipixels.github.io/tools/sfx-pitch-studio/) — test semitone shifts, random pitch jitter and copy Godot 4 / Unity code
+- [Sprite sheet grid & FPS inspector](https://anipixels.github.io/tools/sprite-sheet-inspector/) — slice grids, inspect origin crosshairs and preview animation speed
+- [Audio loudness & loop-seam checker](https://anipixels.github.io/tools/audio-loop-checker/) — measure peak dBFS, RMS, dead air and loop-seam joins locally
+- [How-to guides](https://anipixels.github.io/guides/) — 19 tested step-by-step tutorials for Godot 4, Unity (C#) and Ren'Py 8
 
 ## Godot version
 
